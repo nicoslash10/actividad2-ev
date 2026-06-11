@@ -20,3 +20,43 @@ img {
 }
 
 /* Tu código va aquí */
+body {
+  font-size: 1.6rem;
+  background-image: url("../img/background.jpg");
+  position: center;
+  background-attachment: fixed;
+}
+
+.navbar {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem 4rem;
+}
+
+.contenedor {
+  margin: 0 auto;
+  width: 140rem;
+}
+
+.texto-principal {
+  color: white;
+  text-decoration: none;
+  font-size: 4.5rem;
+  font-weight: bold;
+}
+
+.navbar-items {
+  display: flex;
+}
+
+.navbar-items li {
+  list-style: none;
+}
+
+.navbar-items li a {
+  color: white;
+  text-decoration: none;
+  margin-left: 5rem;
+  font-size: 2rem;
+}
